@@ -1,16 +1,25 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm ajajhstar
 
-<!--
-**ajajhstar/ajajhstar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing CSS; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Repository | Description | Language |
+|---|---|---|
+| [portfolio1](https://github.com/ajajhstar/portfolio1) | A small project used for daily work. | CSS |
+| [portfolio](https://github.com/ajajhstar/portfolio) | Notes collected while building things. | CSS |
+
+### Tech Stack
+
+<img src="https://skillicons.dev/icons?i=css" />
+
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white) 
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ajajhstar&theme=merko" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ajajhstar&theme=merko&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=ajajhstar&theme=merko&no-frame=true&row=1&column=4" />
+
+![Profile views](https://komarev.com/ghpvc/?username=ajajhstar&color=7F52FF)
